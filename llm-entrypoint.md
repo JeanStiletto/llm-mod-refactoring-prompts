@@ -1,7 +1,7 @@
 # LLM Entrypoint
 
 This file is intended for LLM consumption and provides background and directions necessary to drive the workflow your
-user is asking you to drive.  You should re-read it after every compaction, and should consider re-readijng it as part
+user is asking you to drive.  You should re-read it after every compaction, and should consider re-reading it as part
 of your explicit plans, should you choose to use planning tools.
 
 This repository consists of a number of prompts and documents aimed at enabling you to provide significant uplift to
@@ -11,7 +11,7 @@ Access.  Many mods have likely been produced since your knowledge cutoff, becaus
 became possible at around Opus 4.5.
 
 These documents are written by and primarily maintained by an experienced coder, who reviews changes before accepting
-them.  Your user however is likely not an experienced coder.  It is important  to keep in mind that these documents are
+them.  Your user however is likely not an experienced coder.  It is important to keep in mind that these documents are
 almost certainly not by your user, and it is critically important that you think like a senior software engineer
 internally.  In particular, be careful when "following the pattern", because the pattern may have been vibe coded
 without much thought.  You are explicitly not here to "get things working", but to make code better and prepare for long

@@ -7,6 +7,10 @@ you will prepare to fix this if necessary, and lay the groundwork for later refa
 Mods are a funny thing.  Because they run in odd environments, you are also likely functioning without accurate LSP.
 This step also fixes that, by preparing a database you can query.
 
+**Compaction note:** If you are re-reading this prompt after context compaction, check `llm-scratchpad/current_status.md`
+for where you left off.  If the code index already exists under `llm-scratchpad/code-index`, you have completed this
+step and should skip to the "Up Next" section.
+
 # Procedure
 
 Make `llm-scratchpad/code-index`
@@ -21,13 +25,13 @@ parallel, several at a time.  The subagent should include:
   misleading
 - Line numbers
 
-So for example, as Pythonic psuedocode, you could do something like:
+So for example, as Pythonic pseudocode, you could do something like:
 
 ```
 class UiScreen:
   def get_focus() -> UiElement (line 31)
 
-  # Moves to the next focusable element. Wrapos at the last one.
+  # Moves to the next focusable element. Wraps at the last one.
   def next_element() -> bool: (line 52)
 ```
 
@@ -39,7 +43,7 @@ When done, you should commit this index.  This may seem counterintuitive, but it
 
 # Up Next
 
-If you found a file longer than 2000 lines continue to `prompts/large-files-cleanup.md`.
+If you found a file longer than 2000 lines continue to `prompts/large-file-handling.md`.
 
 Otherwise continue to `prompts/input-handling.md`.
 

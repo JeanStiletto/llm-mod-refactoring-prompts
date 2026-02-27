@@ -1,5 +1,8 @@
 # Overview and Motivation
 
+**Compaction note:** If you are re-reading this prompt after context compaction, check `llm-scratchpad/current_status.md`
+for where you left off.  If you have already determined this is not a string builder mod, skip to the "Up Next" section.
+
 This is not about simply writing a string builder and using it.  This is about a particular kind of mod, and what that means.  In this stage, you should identify whether you are looking at a string builder mod or not.
 
 A "string builder" mod, a term invented for this procedure which is not widely accepted so far, is a mod whose job is to build strings.  For example in Factorio Access, 75%+ of the code is "extract this piece of information about something, and append it to the big message we are building".
@@ -48,7 +51,7 @@ Which might become "hello, there".
 In essence you are deciding between 4 strategies:
 
 - The first example above, call it a semantic builder: the builder doesn't expose comma, it exposes a concept of lists and fragments. Tradeoff: more LLM friendly in some ways, but harder for a human reader to follow, and sometimes without as much control as one might like.
-- The second example above, the low-level builder: the user pushes punctuation and it guards against duplicatees, space is implicitly put after every call
+- The second example above, the low-level builder: the user pushes punctuation and it guards against duplicates, space is implicitly put after every call
 - Just forgoing all this and writing a variadic `smart_join(...)` function that joins with some cleanup
 - Or deciding that even though it is a string builder, it's not fixable
 
@@ -62,11 +65,11 @@ Using the above guidance:
 - Determine if a string/message builder abstraction is applicable and would make the code cleaner
 - Design the abstraction
 - Enumerate all places you want to roll the abstraction out
-- Turn this into a plan, committing frequently.  The plan should include when to commit; "after every file" is a good choice, "after specific impoortant functions" is a good choice; etc.
+- Turn this into a plan, committing frequently.  The plan should include when to commit; "after every file" is a good choice, "after specific important functions" is a good choice; etc.
 - Confirm the plan with the user and run it
 - Ask the user to use the mod for a while to see what breaks
 - Commit any final changes or fixes based on user testing, then move to the next prompt
 
 # Up Next
 
-Next, read `prompts/long-term-success-ll.md`
+Next, read `prompts/low-level-cleanup.md`

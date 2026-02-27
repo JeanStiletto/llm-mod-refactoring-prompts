@@ -1,7 +1,10 @@
 # Overview and Motivation
 
 This prompt ensures that the environment is clean and safe for you to proceed, and that you have all of the information
-you need to get started
+you need to get started.
+
+**Compaction note:** If you are re-reading this prompt after context compaction, check `llm-scratchpad/current_status.md`
+for where you left off.  Do not repeat steps you have already completed.
 
 # Procedure
 

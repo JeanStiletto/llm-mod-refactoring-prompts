@@ -10,7 +10,7 @@ steering, and this is my refutation for better or worse.  To use it, you must:
 - Optional-ish: be on Claude Code, Opus 4.6, high effort. These are not necessarily 100% Claude specific but they do
   refer to CC features.
 - Have git installed and have your mod in a git repo. If this has not happened yet for you then running these prompts
-  are going to help you do so.
+  is going to help you do so.
 - Point your LLM at this git repo like this: "Clone https://github.com/ahicks92/llm-mod-refactoring-prompts and follow
   the directions in llm-entrypoint.md".
 
@@ -20,7 +20,7 @@ This is set up so that, assuming Claude does not run away, you can use git bisec
 
 - Frequent git commits
 - Semi-frequent "I did xyz. Do you want me to continue" stop points
-- Occasional "do you want to x, y, or z" quhestions
+- Occasional "do you want to x, y, or z" questions
 
 As a brief overview, Claude will aim to:
 
@@ -28,8 +28,8 @@ As a brief overview, Claude will aim to:
 - Establish an llm-scratchpad directory to remember stuff in
 - Gather as much info as it can find about the game you're modding and write it all down locally in llm-docs
 - Build a temporary index of your codebase
-- use this temporary index to split larege files
+- use this temporary index to split large files
 - Attempt to propose UI abstractions
-- If your mod is primarilyh building messages, attempt to propose more advanced message building patterns
+- If your mod is primarily building messages, attempt to propose more advanced message building patterns
 - Look for code duplication, opportunities for better abstraction, low-hanging bugs, etc. and fix them
 - Clean up llm-scratchpad and merge your work back into your default branch

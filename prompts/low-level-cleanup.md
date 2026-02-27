@@ -1,10 +1,13 @@
-# Motivation and overview
+# Motivation and Overview
+
+**Compaction note:** If you are re-reading this prompt after context compaction, check `llm-scratchpad/current_status.md`
+and your task list for where you left off.  Do not re-propose cleanups you have already completed.
 
 In this stage you will put on your senior developer hat, evaluate the project at the per-file level, and look for things that can be cleaned up with low risk.
 
 # Guidance
 
-The procedure here is simple: you are to build a list of possible cleanups, as long as possible, prune that list to the reasonable subset, present the user with that list, and do the ones they suggest.  In this stage you are considering nthe codebase at the individual file level.  So, spawn a subagent per file and have it return:
+The procedure here is simple: you are to build a list of possible cleanups, as long as possible, prune that list to the reasonable subset, present the user with that list, and do the ones they suggest.  In this stage you are considering the codebase at the individual file level.  So, spawn a subagent per file and have it return:
 
 - A list of things in the file that could be cleaned up
 - An estimate of how many lines this might be removed
@@ -15,7 +18,7 @@ once you have, each subagent should return a large list.  You should take these 
 A good cleanup:
 
 - Removes significant numbers of lines (not all cleanups remove lines! But it is always a good win)
-- Eliminates significant dupolication
+- Eliminates significant duplication
 - Makes code more flexible and easier to read 6 months from now
 - Allows adding more features, especially features we don't know we need today
 - Removes and makes bugs less likely
@@ -37,4 +40,4 @@ using the above guidance:
 
 # Up Next
 
-Next, read `prompts/long-term-success-hl.md`
+Next, read `prompts/high-level-cleanup.md`
